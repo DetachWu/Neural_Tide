@@ -1,0 +1,6 @@
+.env*
+__pycache__/
+*.csv
+.venv/
+prints*/
+text_output/
